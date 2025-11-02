@@ -1,0 +1,240 @@
+{
+  "name": "BehaviorIQ Analytics Dashboard",
+  "baseUrl": "http://localhost:3003",
+  "testSuites": [
+    {
+      "name": "Landing Page Tests",
+      "tests": [
+        {
+          "name": "Landing page loads successfully",
+          "url": "/",
+          "assertions": [
+            {
+              "type": "status",
+              "expected": 200
+            },
+            {
+              "type": "contains",
+              "selector": "h1",
+              "expected": "BehaviorIQ"
+            }
+          ]
+        },
+        {
+          "name": "Sign in button is visible",
+          "url": "/",
+          "assertions": [
+            {
+              "type": "visible",
+              "selector": "button:contains('Sign in')"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dashboard Pages Tests",
+      "tests": [
+        {
+          "name": "Overview Dashboard",
+          "url": "/dashboard",
+          "assertions": [
+            {
+              "type": "contains",
+              "selector": "h1",
+              "expected": "Analytics Dashboard"
+            }
+          ]
+        },
+        {
+          "name": "Real-time Analytics Page",
+          "url": "/dashboard/realtime",
+          "assertions": [
+            {
+              "type": "contains",
+              "selector": "h1",
+              "expected": "Real-time Analytics"
+            }
+          ]
+        },
+        {
+          "name": "Customer Analytics Page",
+          "url": "/dashboard/customers",
+          "assertions": [
+            {
+              "type": "contains",
+              "selector": "h1",
+              "expected": "Customer Analytics"
+            }
+          ]
+        },
+        {
+          "name": "Purchase Intent Page",
+          "url": "/dashboard/intent",
+          "assertions": [
+            {
+              "type": "contains",
+              "selector": "h1",
+              "expected": "Purchase Intent"
+            }
+          ]
+        },
+        {
+          "name": "Anomaly Detection Page",
+          "url": "/dashboard/anomalies",
+          "assertions": [
+            {
+              "type": "contains",
+              "selector": "h1",
+              "expected": "Anomaly Detection"
+            }
+          ]
+        },
+        {
+          "name": "Cohort Analysis Page",
+          "url": "/dashboard/cohorts",
+          "assertions": [
+            {
+              "type": "contains",
+              "selector": "h1",
+              "expected": "Cohort Analysis"
+            }
+          ]
+        },
+        {
+          "name": "Customer Journey Page",
+          "url": "/dashboard/journey",
+          "assertions": [
+            {
+              "type": "contains",
+              "selector": "h1",
+              "expected": "Customer Journey"
+            }
+          ]
+        },
+        {
+          "name": "Reports Page",
+          "url": "/dashboard/reports",
+          "assertions": [
+            {
+              "type": "contains",
+              "selector": "h1",
+              "expected": "Reports & Insights"
+            }
+          ]
+        },
+        {
+          "name": "Settings Page",
+          "url": "/dashboard/settings",
+          "assertions": [
+            {
+              "type": "contains",
+              "selector": "h1",
+              "expected": "Settings"
+            }
+          ]
+        },
+        {
+          "name": "Profile Page",
+          "url": "/dashboard/profile",
+          "assertions": [
+            {
+              "type": "contains",
+              "selector": "h1",
+              "expected": "Profile"
+            }
+          ]
+        },
+        {
+          "name": "Notifications Page",
+          "url": "/dashboard/notifications",
+          "assertions": [
+            {
+              "type": "contains",
+              "selector": "h1",
+              "expected": "Notifications"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UI Component Tests",
+      "tests": [
+        {
+          "name": "Sidebar navigation is present",
+          "url": "/dashboard",
+          "assertions": [
+            {
+              "type": "visible",
+              "selector": "aside"
+            },
+            {
+              "type": "contains",
+              "selector": "aside",
+              "expected": "BehaviorIQ"
+            }
+          ]
+        },
+        {
+          "name": "Metric cards render correctly",
+          "url": "/dashboard",
+          "assertions": [
+            {
+              "type": "count",
+              "selector": ".bg-gradient-to-br",
+              "expected": ">= 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Responsive Design Tests",
+      "tests": [
+        {
+          "name": "Mobile viewport - Landing page",
+          "url": "/",
+          "viewport": {
+            "width": 375,
+            "height": 667
+          },
+          "assertions": [
+            {
+              "type": "status",
+              "expected": 200
+            }
+          ]
+        },
+        {
+          "name": "Tablet viewport - Dashboard",
+          "url": "/dashboard",
+          "viewport": {
+            "width": 768,
+            "height": 1024
+          },
+          "assertions": [
+            {
+              "type": "status",
+              "expected": 200
+            }
+          ]
+        },
+        {
+          "name": "Desktop viewport - Dashboard",
+          "url": "/dashboard",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "assertions": [
+            {
+              "type": "status",
+              "expected": 200
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

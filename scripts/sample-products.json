@@ -1,0 +1,211 @@
+[
+  {
+    "name": "Classic White T-Shirt",
+    "description": "Premium 100% cotton t-shirt with a comfortable regular fit. Perfect for everyday wear.",
+    "price": 599,
+    "category": "men",
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600",
+      "https://images.unsplash.com/photo-1622445275463-afa2ab738c34?w=600"
+    ],
+    "sizes": [
+      { "size": "S", "available": true, "inventory": 10 },
+      { "size": "M", "available": true, "inventory": 15 },
+      { "size": "L", "available": true, "inventory": 12 },
+      { "size": "XL", "available": true, "inventory": 8 }
+    ],
+    "colors": [
+      { "name": "White", "hex": "#FFFFFF", "available": true },
+      { "name": "Black", "hex": "#000000", "available": true },
+      { "name": "Navy", "hex": "#000080", "available": true }
+    ],
+    "inventory": 45,
+    "sku": "TSH-MEN-001",
+    "tags": ["casual", "cotton", "basic", "essentials"],
+    "featured": true,
+    "specifications": "Material: 100% Cotton\nFit: Regular\nNeck: Round\nSleeve: Short",
+    "careInstructions": "Machine wash cold\nDo not bleach\nTumble dry low\nIron on low heat"
+  },
+  {
+    "name": "Slim Fit Denim Jeans",
+    "description": "Modern slim fit jeans with stretch denim for ultimate comfort and style.",
+    "price": 1999,
+    "category": "men",
+    "images": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600"
+    ],
+    "sizes": [
+      { "size": "30", "available": true, "inventory": 8 },
+      { "size": "32", "available": true, "inventory": 12 },
+      { "size": "34", "available": true, "inventory": 10 },
+      { "size": "36", "available": true, "inventory": 6 }
+    ],
+    "colors": [
+      { "name": "Dark Blue", "hex": "#1E3A8A", "available": true },
+      { "name": "Light Blue", "hex": "#3B82F6", "available": true },
+      { "name": "Black", "hex": "#000000", "available": true }
+    ],
+    "inventory": 36,
+    "sku": "JNS-MEN-002",
+    "tags": ["denim", "jeans", "casual", "slim-fit"],
+    "featured": true,
+    "specifications": "Material: 98% Cotton, 2% Elastane\nFit: Slim\nRise: Mid\nClosure: Zipper with button",
+    "careInstructions": "Machine wash cold with like colors\nDo not bleach\nTumble dry low\nIron if needed"
+  },
+  {
+    "name": "Floral Summer Dress",
+    "description": "Elegant floral print dress perfect for summer occasions. Lightweight and breathable fabric.",
+    "price": 2499,
+    "category": "women",
+    "images": [
+      "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=600",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600"
+    ],
+    "sizes": [
+      { "size": "XS", "available": true, "inventory": 5 },
+      { "size": "S", "available": true, "inventory": 10 },
+      { "size": "M", "available": true, "inventory": 12 },
+      { "size": "L", "available": true, "inventory": 8 },
+      { "size": "XL", "available": true, "inventory": 5 }
+    ],
+    "colors": [
+      { "name": "Pink Floral", "hex": "#FFC0CB", "available": true },
+      { "name": "Blue Floral", "hex": "#87CEEB", "available": true }
+    ],
+    "inventory": 40,
+    "sku": "DRS-WMN-003",
+    "tags": ["dress", "summer", "floral", "casual", "party"],
+    "featured": true,
+    "specifications": "Material: 100% Rayon\nLength: Midi\nSleeve: Sleeveless\nClosure: Back zipper",
+    "careInstructions": "Hand wash cold\nDo not bleach\nHang to dry\nIron on low heat if needed"
+  },
+  {
+    "name": "Leather Crossbody Bag",
+    "description": "Genuine leather crossbody bag with adjustable strap. Perfect for daily use.",
+    "price": 3499,
+    "category": "accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600"
+    ],
+    "sizes": [
+      { "size": "One Size", "available": true, "inventory": 20 }
+    ],
+    "colors": [
+      { "name": "Brown", "hex": "#8B4513", "available": true },
+      { "name": "Black", "hex": "#000000", "available": true },
+      { "name": "Tan", "hex": "#D2B48C", "available": true }
+    ],
+    "inventory": 20,
+    "sku": "BAG-ACC-004",
+    "tags": ["bag", "leather", "crossbody", "accessories"],
+    "featured": true,
+    "specifications": "Material: Genuine Leather\nDimensions: 9\" x 7\" x 3\"\nStrap: Adjustable\nClosure: Magnetic snap",
+    "careInstructions": "Wipe clean with damp cloth\nDo not machine wash\nStore in dust bag when not in use\nCondition leather periodically"
+  },
+  {
+    "name": "Classic Aviator Sunglasses",
+    "description": "Timeless aviator sunglasses with UV protection. Metal frame with gradient lenses.",
+    "price": 1299,
+    "category": "accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600",
+      "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600"
+    ],
+    "sizes": [
+      { "size": "One Size", "available": true, "inventory": 30 }
+    ],
+    "colors": [
+      { "name": "Gold/Brown", "hex": "#FFD700", "available": true },
+      { "name": "Silver/Grey", "hex": "#C0C0C0", "available": true },
+      { "name": "Black/Black", "hex": "#000000", "available": true }
+    ],
+    "inventory": 30,
+    "sku": "SUN-ACC-005",
+    "tags": ["sunglasses", "aviator", "accessories", "eyewear"],
+    "featured": false,
+    "specifications": "Frame: Metal\nLens: Gradient\nUV Protection: 100% UV400\nBridge: 14mm",
+    "careInstructions": "Clean with microfiber cloth\nStore in protective case\nAvoid extreme heat\nDo not use harsh chemicals"
+  },
+  {
+    "name": "Casual Sneakers",
+    "description": "Comfortable canvas sneakers perfect for everyday wear. Cushioned insole for all-day comfort.",
+    "price": 1799,
+    "category": "sale",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600"
+    ],
+    "sizes": [
+      { "size": "7", "available": true, "inventory": 5 },
+      { "size": "8", "available": true, "inventory": 8 },
+      { "size": "9", "available": true, "inventory": 10 },
+      { "size": "10", "available": true, "inventory": 7 },
+      { "size": "11", "available": true, "inventory": 5 }
+    ],
+    "colors": [
+      { "name": "White", "hex": "#FFFFFF", "available": true },
+      { "name": "Black", "hex": "#000000", "available": true },
+      { "name": "Navy", "hex": "#000080", "available": true }
+    ],
+    "inventory": 35,
+    "sku": "SNK-SAL-006",
+    "tags": ["sneakers", "shoes", "casual", "sale"],
+    "featured": false,
+    "specifications": "Upper: Canvas\nSole: Rubber\nClosure: Lace-up\nInsole: Cushioned",
+    "careInstructions": "Wipe clean with damp cloth\nAir dry only\nDo not machine wash\nRemove insoles before cleaning"
+  },
+  {
+    "name": "Striped Polo Shirt",
+    "description": "Classic striped polo shirt in breathable cotton blend. Perfect for smart casual occasions.",
+    "price": 899,
+    "category": "men",
+    "images": [
+      "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=600"
+    ],
+    "sizes": [
+      { "size": "S", "available": true, "inventory": 8 },
+      { "size": "M", "available": true, "inventory": 12 },
+      { "size": "L", "available": true, "inventory": 10 },
+      { "size": "XL", "available": true, "inventory": 6 }
+    ],
+    "colors": [
+      { "name": "Navy/White", "hex": "#000080", "available": true },
+      { "name": "Red/White", "hex": "#DC143C", "available": true }
+    ],
+    "inventory": 36,
+    "sku": "PLO-MEN-007",
+    "tags": ["polo", "casual", "striped", "cotton"],
+    "featured": false,
+    "specifications": "Material: 60% Cotton, 40% Polyester\nFit: Regular\nCollar: Polo\nSleeve: Short",
+    "careInstructions": "Machine wash cold\nDo not bleach\nTumble dry low\nIron on medium heat"
+  },
+  {
+    "name": "High-Waisted Yoga Pants",
+    "description": "Stretchy and comfortable yoga pants with moisture-wicking fabric. Perfect for workouts or lounging.",
+    "price": 1499,
+    "category": "women",
+    "images": [
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=600"
+    ],
+    "sizes": [
+      { "size": "XS", "available": true, "inventory": 6 },
+      { "size": "S", "available": true, "inventory": 10 },
+      { "size": "M", "available": true, "inventory": 12 },
+      { "size": "L", "available": true, "inventory": 8 },
+      { "size": "XL", "available": true, "inventory": 4 }
+    ],
+    "colors": [
+      { "name": "Black", "hex": "#000000", "available": true },
+      { "name": "Navy", "hex": "#000080", "available": true },
+      { "name": "Purple", "hex": "#800080", "available": true }
+    ],
+    "inventory": 40,
+    "sku": "YGA-WMN-008",
+    "tags": ["yoga", "activewear", "leggings", "fitness"],
+    "featured": true,
+    "specifications": "Material: 88% Polyester, 12% Spandex\nRise: High\nLength: Full\nWaistband: Elastic",
+    "careInstructions": "Machine wash cold\nDo not bleach\nHang to dry\nDo not iron"
+  }
+]
